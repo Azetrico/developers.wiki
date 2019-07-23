@@ -1,5 +1,6 @@
 # Formatting
-> ### ⚠️ Please make sure you are using the Markdown edit mode! If you are not familiar with Markdown, we suggest you read https://guides.github.com/features/mastering-markdown/ (GitHub's Mastering Markdown Guide!)
+> ### ⚠️ Please make sure you are using the Markdown edit mode! 
+If you are not familiar with Markdown, we suggest you read [GitHub's "Mastering Markdown" Guide!](https://guides.github.com/features/mastering-markdown/)
 ## Title
 At the beginning of each page, you should add a title header (h1), here is an example:
 `# Title Goes Here`
