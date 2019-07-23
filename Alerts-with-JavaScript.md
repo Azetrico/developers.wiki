@@ -10,8 +10,11 @@ Firefox | ✅
 Opera | ✅
 Edge | ✅
 Safari | ✅
+
 ✅= Fully Compatible
+
 ☑️ = Partially Compatible
+
 ❌ = Not Compatible
 
 
