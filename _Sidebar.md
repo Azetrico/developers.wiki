@@ -1,4 +1,4 @@
 # Popular Pages
-### [Alerts](https://github.com/Azetrico/developers/wiki/Alerts-with-JavaScript)
+### [JavaScript Alerts](https://github.com/Azetrico/developers/wiki/JavaScript-Alerts)
 
 ### [Formatting](https://github.com/Azetrico/developers/wiki/Special:Formatting)
