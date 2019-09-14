@@ -66,8 +66,8 @@ My char is Hello World!
 # Changing Variable Values 
 Changing a variable's value is easy!
 ```c
-my_char = "new value"
-my_int = 9
-my_float = 1.2
+my_char = "new value";
+my_int = 9;
+my_float = 1.2;
 ```
 # 🥇 Horray! You have completed this tutorial on variables!
