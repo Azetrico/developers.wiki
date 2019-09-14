@@ -63,5 +63,13 @@ My float is 5.220000
 My int is 2
 My char is Hello World!
 ```
-You can also make int and floats as characters, but you will need to 
+# Changing Variable Values 
+Changing a variable's value is easy!
+```c
+...
+my_char = "new value"
+my_int = 9
+my_float = 1.2
+...
+```
 # 🥇 Horray! You have completed this tutorial on variables!
