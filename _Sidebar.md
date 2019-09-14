@@ -4,5 +4,5 @@
 ### [JavaScript](https://github.com/Azetrico/developers/wiki/JavaScript)
 ### [C](https://github.com/Azetrico/developers/wiki/Python)
 
-# Other
-### [Formatting](https://github.com/Azetrico/developers/wiki/Special:Formatting)
+## Other
+#### [Formatting](https://github.com/Azetrico/developers/wiki/Special:Formatting)
