@@ -5,4 +5,4 @@
 ### [C](https://github.com/Azetrico/developers/wiki/C)
 
 ## Other
-#### [Formatting](https://github.com/Azetrico/developers/wiki/Special:Formatting)
+#### [Formatting](https://github.com/Azetrico/developers/wiki/_Formatting)
