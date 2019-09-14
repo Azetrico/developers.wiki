@@ -21,7 +21,7 @@ Floats are referenced in a `printf` using `%f` (ex. `printf("My float is %f", my
 
 You might see some extra 0s at the end while printing a float, but don't worry about that for now!
 
-## Char ('char') Variables
+## Char (`char`) Variables
 The last type of variable we will learn about today is a `char` variable, which is also known as a string!
 
 Char variables can store text (strings)
