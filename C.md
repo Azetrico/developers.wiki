@@ -1,3 +1,4 @@
 # C Home
 ### Available Articles:
-[Variables](https://github.com/Azetrico/developers/wiki/C-Variables)
+* [Getting Started](https://github.com/Azetrico/developers/wiki/C-Getting-Started)
+* [Variables](https://github.com/Azetrico/developers/wiki/C-Variables)
