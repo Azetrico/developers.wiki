@@ -7,4 +7,4 @@ JavaScript, often abbreviated as JS, is a high-level, interpreted scripting lang
 
 _Source: [Wikipedia](https://en.wikipedia.org/wiki/JavaScript) as of Sept. 14, 2019_
 ### Available Articles:
-[Alerts [alert()]](https://github.com/Azetrico/developers/wiki/JavaScript-Alerts)
+1.[Alerts [alert()]](https://github.com/Azetrico/developers/wiki/JavaScript-Alerts)
